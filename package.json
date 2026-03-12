@@ -1,0 +1,23 @@
+{
+  "name": "scrappdf",
+  "version": "1.0.0",
+  "description": "Proyecto para extraer información de pdfs mediante la técnica de scrapping",
+  "homepage": "https://github.com/NineckHournou-PP/scrappdf#readme",
+  "bugs": {
+    "url": "https://github.com/NineckHournou-PP/scrappdf/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NineckHournou-PP/scrappdf.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "dependencies": {
+    "pdf-parse": "^2.4.5"
+  }
+}
